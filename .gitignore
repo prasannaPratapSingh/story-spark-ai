@@ -18,8 +18,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Environment (never commit secrets)
-.env
-.env.*
 !.env.example
 !.env*.example
 .env .example
@@ -30,7 +28,6 @@ Desktop.ini
 
 # IDE / editor
 .idea/
-.vscode/*
 !.vscode/extensions.json
 *.suo
 *.ntvs*
@@ -55,7 +52,6 @@ backend/ml/__pycache__/
 backend/ml/my_tuner/
 backend/ml/saved/
 *.pyc
-.env
 node_modules/
 
 dist/
@@ -67,3 +63,4 @@ tatus
 vzdfx
 *.save
 *.txt
+config.bat
